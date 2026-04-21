@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f6f1eb;
+  overflow: hidden;
+}
+
+/* ---------- LOGIN COVER ---------- */
+.cover {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: url("bg.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(10,35,20,0.6), rgba(0,0,0,0.85));
+}
+
+/* cinematic gold glow */
+.glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 30% 30%, rgba(212,175,55,0.08), transparent 60%),
+              radial-gradient(circle at 70% 70%, rgba(255,255,255,0.05), transparent 60%);
+  animation: floatGlow 6s infinite alternate;
+}
+
+@keyframes floatGlow {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+/* ---------- LOGIN BOX ---------- */
+.login-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(0,0,0,0.45);
+  padding: 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 300px;
+  border: 1px solid rgba(212,175,55,0.3);
+}
+
+.login-box h2 {
+  color: #d4af37;
+  font-weight: normal;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+/* inputs */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid rgba(212,175,55,0.6);
+  border-radius: 20px;
+  background: transparent;
+  color: white;
+  text-align: center;
+  outline: none;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* enter button */
+.enter-btn {
+  margin-top: 15px;
+  padding: 10px 26px;
+  border: 1px solid #d4af37;
+  background: transparent;
+  color: #d4af37;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 1px;
+}
+
+.enter-btn:hover {
+  background: #d4af37;
+  color: #0b1f14;
+  transform: scale(1.05);
+}
+
+/* ---------- MAIN PAGE ---------- */
+.page {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* letter card */
+.card {
+  max-width: 650px;
+  background: rgba(255,255,255,0.78);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* letter text */
+#letter {
+  text-align: left;
+  line-height: 1.8;
+  color: #3b2f2a;
+  white-space: pre-line;
+  margin-top: 20px;
+}
+
+/* photo gallery */
+.gallery {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* buttons */
+.btn {
+  margin-top: 20px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 25px;
+  background: #2f2a26;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #111;
+  transform: scale(1.05);
+}
